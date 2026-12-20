@@ -6,4 +6,5 @@
 - Add customizable active tab outline width from 1 to 5 px.
 - Add theme-color/custom-color toggle for the active tab outline.
 - Fix loss of tab groups when restoring a closed Firefox window.
+- Add a theme-aware toolbar icon for light and dark themes.
 - Rebrand as GS Tab Grouping Panorama with a new add-on ID.
