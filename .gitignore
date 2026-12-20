@@ -1,0 +1,6 @@
+*.xpi
+web-ext-artifacts/
+git.sh
+archive/
+testing/
+.DS_Store

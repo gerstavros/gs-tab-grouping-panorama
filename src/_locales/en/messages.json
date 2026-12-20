@@ -1,0 +1,126 @@
+{
+	"defaultGroupName": {
+		"message": "Unnamed"
+	},
+
+	"newTabGroup": {
+		"message": "New Tab Group"
+	},
+	"nextTabGroup": {
+		"message": "Next Tab Group"
+	},
+	"previousTabGroup": {
+		"message": "Previous Tab Group"
+	},
+
+	"moveTabToGroup": {
+		"message": "Move to Group"
+	},
+
+
+	"optionKeyboardShortcuts": {
+		"message": "Keyboard Shortcuts"
+	},
+	"optionKeyboardShortcutsDirections": {
+		"message": "To change shortcuts please go to the Gear Icon in the top right and choose \"Manage Extension Shortcuts\""
+	},
+
+	"optionGeneral": {
+		"message": "General"
+	},
+	"optionTheme": {
+		"message": "Theme"
+	},
+	"optionThemeAuto": {
+		"message": "System"
+	},
+	"optionThemeCustom": {
+		"message": "Browser"
+	},
+	"optionThemeLight": {
+		"message": "Light"
+	},
+	"optionThemeDark": {
+		"message": "Dark"
+	},
+	"optionListView": {
+		"message": "List view for tiny tabs"
+	},
+
+	"optionTabAppearance": {
+		"message": "Tab Appearance"
+	},
+	"optionActiveTabOutlineWidth": {
+		"message": "Active tab outline width"
+	},
+	"optionActiveTabOutlineUseThemeColor": {
+		"message": "Use theme color"
+	},
+	"optionActiveTabOutlineColor": {
+		"message": "Active tab outline color"
+	},
+	"optionResetColor": {
+		"message": "Reset"
+	},
+
+	"optionBackup": {
+		"message": "Backup"
+	},
+	"optionSaveBackup": {
+		"message": "Save new Backup to file"
+	},
+	"optionSaveBackupButton": {
+		"message": "Save As..."
+	},
+	"optionLoadBackup": {
+		"message": "Load a Backup"
+	},
+	"optionLoadBackupSelect": {
+		"message": "Select Backup"
+	},
+	"optionLoadBackupBrowse": {
+		"message": "Browse..."
+	},
+	"optionLoadBackupButton": {
+		"message": "Load"
+	},
+	"optionLoadError": {
+		"message": "Invalid file type"
+	},
+	"optionAutoBackup": {
+		"message": "Auto Backup"
+	},
+	"optionAutomaticBackupInterval": {
+		"message": "Automatic Backup interval"
+	},
+	"optionAutomaticBackupIntervalNever": {
+		"message": "Never"
+	},
+	"optionAutomaticBackupIntervalValue": {
+		"message": "$1h $2min"
+	},
+	"optionMaxBackups": {
+		"message": "Maximum number of auto backups"
+	},
+
+	"optionStatistics": {
+		"message": "Statistics"
+	},
+	"optionNumberOfTabs": {
+		"message": "Number of Tabs"
+	},
+	"optionNumberOfTabsValue": {
+		"message": "$1 ($2 active)"
+	},
+	"optionThumbnailCache": {
+		"message": "Thumbnail Cache"
+	},
+
+
+	"togglePanoramaView": {
+		"message": "Toggle GS Tab Grouping Panorama"
+	},
+	"pvCloseGroupConfirmation": {
+		"message": "Close the $1 $1{tab, tabs} in this Group?"
+	}
+}

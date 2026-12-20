@@ -1,0 +1,123 @@
+{
+	"defaultGroupName": {
+		"message": "無名グループ"
+	},
+
+	"togglePanoramaView": {
+		"message": "GS Tab Grouping Panoramaを切り替える"
+	},
+
+	"newTabGroup": {
+		"message": "新しいグループ"
+	},
+	"nextTabGroup": {
+		"message": "次のグループへ"
+	},
+	"previousTabGroup": {
+		"message": "前のグループへ"
+	},
+
+
+	"optionKeyboardShortcuts": {
+		"message": "ショートカットキー"
+	},
+	"optionKeyboardShortcutsDirections": {
+		"message": "ショートカットキーを変更する場合は右上の「アドオンツール」に入ってる「拡張機能のショートカットキーの管理」を使ってください。"
+	},
+
+	"optionGeneral": {
+		"message": "一般"
+	},
+	"optionTheme": {
+		"message": "テーマ"
+	},
+	"optionThemeAuto": {
+		"message": "システムに合わせる"
+	},
+	"optionThemeCustom": {
+		"message": "ブラウザに合わせる"
+	},
+	"optionThemeLight": {
+		"message": "ライトモード（明るい）"
+	},
+	"optionThemeDark": {
+		"message": "ダークモード（暗い）"
+	},
+	"optionListView": {
+		"message": "小さなタブの一覧表示"
+	},
+
+	"optionTabAppearance": {
+		"message": "Tab Appearance"
+	},
+	"optionActiveTabOutlineWidth": {
+		"message": "Active tab outline width"
+	},
+	"optionActiveTabOutlineUseThemeColor": {
+		"message": "\u30c6\u30fc\u30de\u306e\u8272\u3092\u4f7f\u7528"
+	},
+	"optionActiveTabOutlineColor": {
+		"message": "Active tab outline color"
+	},
+	"optionResetColor": {
+		"message": "Reset"
+	},
+
+	"optionBackup": {
+		"message": "バックアップ"
+	},
+	"optionSaveBackup": {
+		"message": "新しいバックアップを保存"
+	},
+	"optionSaveBackupButton": {
+		"message": "保存..."
+	},
+	"optionLoadBackup": {
+		"message": "バックアップを読み込む"
+	},
+	"optionLoadBackupSelect": {
+		"message": "バックアップを選択"
+	},
+	"optionLoadBackupBrowse": {
+		"message": "参照..."
+	},
+	"optionLoadBackupButton": {
+		"message": "開く"
+	},
+	"optionLoadError": {
+		"message": "無効なファイルタイプ"
+	},
+	"optionAutoBackup": {
+		"message": "自動バックアップ"
+	},
+	"optionAutomaticBackupInterval": {
+		"message": "自動バックアップの頻度"
+	},
+	"optionAutomaticBackupIntervalNever": {
+		"message": "しない"
+	},
+	"optionAutomaticBackupIntervalValue": {
+		"message": "$1時間$2分"
+	},
+	"optionMaxBackups": {
+		"message": "自動バックアップの最大数"
+	},
+
+	"optionStatistics": {
+		"message": "情報"
+	},
+	"optionNumberOfTabs": {
+		"message": "タブの数"
+	},
+	"optionNumberOfTabsValue": {
+		"message": "$1（有効状態、$2つ）"
+	},
+	"optionThumbnailCache": {
+		"message": " サムネイルのキャッシュ"
+	},
+
+
+	"pvCloseGroupConfirmation": {
+		"message": "グループの$1タブを閉じる?"
+	}
+}

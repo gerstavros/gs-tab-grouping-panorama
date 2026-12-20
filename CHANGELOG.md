@@ -1,0 +1,9 @@
+# Changelog
+
+## 1.0.0 — Unreleased
+
+- Initial maintained fork based on Panorama View 0.9.11.
+- Add customizable active tab outline width from 1 to 5 px.
+- Add theme-color/custom-color toggle for the active tab outline.
+- Fix loss of tab groups when restoring a closed Firefox window.
+- Rebrand as GS Tab Grouping Panorama with a new add-on ID.
