@@ -8,6 +8,8 @@ Maintained by [Gerstavros](https://gerstavros.com). Maintainers are welcomed. Th
 
 #### Install from Mozilla Addons: 
 
+[Mozilla Addons page](https://addons.mozilla.org/el/firefox/addon/gs-tab-grouping-panorama/)
+
 ## Status
 
 This is an independent, maintained fork of [Panorama View](https://github.com/photodiode/panorama-view), based on upstream version 0.9.11. It includes various fixes and improvements, explained on every commit.
