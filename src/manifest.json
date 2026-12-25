@@ -2,7 +2,7 @@
 	"manifest_version": 2,
 	"name": "GS Tab Grouping Panorama",
 	"description": "Organize tabs into visual groups with restore-safe persistence and a customizable active tab outline.",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"icons": {
 		"16": "gfx/logo/logo-16.png",
 		"24": "gfx/logo/logo-24.png",

@@ -161,7 +161,8 @@ export async function setInterval(interval) {
 }
 
 export async function getInterval() {
-	return (await browser.storage.local.get('autoBackupInterval')).autoBackupInterval || 0;
+	const {autoBackupInterval} = await browser.storage.local.get('autoBackupInterval');
+	return autoBackupInterval ?? 30;
 }
 
 export async function getBackups() {
